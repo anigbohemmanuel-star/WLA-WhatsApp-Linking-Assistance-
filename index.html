@@ -4,108 +4,40 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WLA | WhatsApp Linking Assistance</title>
+<title>WLA - WhatsApp Linking Assistance</title>
+<link rel="stylesheet" href="style.css">
 
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#101820;
- color:white;
+.banner {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  margin-bottom: 20px;
 }
-header{
- background:#172b25;
- text-align:center;
- padding:25px;
+.success-icon {
+  font-size: 65px;
+  color: #25d366;
 }
-.logo{
- font-size:36px;
- font-weight:bold;
- color:#25d366;
-}
-header p{color:#cbd5d1}
-main{
- max-width:500px;
- margin:30px auto;
- padding:25px;
- background:#1c292e;
- border-radius:15px;
-}
-h2{text-align:center}
-p{line-height:1.6;color:#d5dfda}
-label{display:block;margin:16px 0 7px}
-input,textarea{
- width:100%;
- padding:13px;
- border:1px solid #50615a;
- border-radius:7px;
- background:#101820;
- color:white;
- font-size:16px;
-}
-button{
- width:100%;
- padding:14px;
- margin-top:18px;
- background:#25d366;
- color:#102019;
- border:0;
- border-radius:8px;
- font-weight:bold;
- font-size:16px;
- cursor:pointer;
-}
-.language{
- max-width:500px;
- margin:15px auto;
- text-align:right;
- padding:0 15px;
-}
-.language button{
- width:auto;
- margin:0;
- padding:10px 15px;
-}
-.price{
- text-align:center;
- padding:18px;
- background:#243c32;
- border-radius:10px;
- margin:20px 0;
-}
-.price strong{
- font-size:32px;
- color:#25d366;
-}
-.notice{
- background:#25352e;
- border-left:4px solid #25d366;
- padding:15px;
- border-radius:6px;
-}
-.small{font-size:12px;color:#aab8b0}
-#success{display:none;text-align:center}
 </style>
 </head>
 
 <body>
 
 <header>
- <div class="logo">WLA</div>
- <h2 data-en="WhatsApp Linking Assistance"
- data-es="Asistencia para vincular WhatsApp">
- WhatsApp Linking Assistance
- </h2>
- <p data-en="Professional Customer Assistance"
- data-es="Asistencia profesional al cliente">
- Professional Customer Assistance
- </p>
+  <img src="wla-banner.png"
+       alt="WLA promotional banner"
+       class="banner">
+
+  <div class="logo">WLA</div>
+  <h2 data-en="WhatsApp Linking Assistance"
+      data-es="Asistencia para vincular WhatsApp">
+    WhatsApp Linking Assistance
+  </h2>
 </header>
 
 <div class="language">
- <button onclick="setLanguage('en')">English</button>
- <button onclick="setLanguage('es')">Español</button>
+  <button onclick="setLanguage('en')">English</button>
+  <button onclick="setLanguage('es')">Español</button>
 </div>
 
 <main>
@@ -113,24 +45,24 @@ button{
 <section id="registration">
 
 <h2 data-en="Customer Registration"
-data-es="Registro de clientes">Customer Registration</h2>
+    data-es="Registro de clientes">Customer Registration</h2>
 
-<p data-en="Complete the form to request WhatsApp Business linking assistance."
-data-es="Complete el formulario para solicitar asistencia para vincular WhatsApp Business.">
-Complete the form to request WhatsApp Business linking assistance.
+<p data-en="Complete the form below to submit your assistance request."
+   data-es="Complete el siguiente formulario para enviar su solicitud.">
+Complete the form below to submit your assistance request.
 </p>
 
 <div class="price">
- <span data-en="Service Fee" data-es="Tarifa del servicio">Service Fee</span>
- <br>
- <strong>$200 USD</strong>
+  Service Fee
+  <br>
+  <strong>$200 USD</strong>
 </div>
 
 <div class="notice">
- <p data-en="Your final payment of $200 USD is required to proceed with your WhatsApp Business linking assistance. Once your payment has been verified, you will receive instructions for obtaining the official linking QR code for the phone number you wish to link. You must approve and complete the linking process through WhatsApp Business on your device."
- data-es="Se requiere un pago final de 200 USD para continuar con la asistencia de vinculación de WhatsApp Business. Una vez verificado el pago, recibirá instrucciones para obtener el código QR oficial de vinculación del número de teléfono que desea vincular. Deberá autorizar y completar el proceso de vinculación mediante WhatsApp Business en su dispositivo.">
- Your final payment of $200 USD is required to proceed with your WhatsApp Business linking assistance. Once your payment has been verified, you will receive instructions for obtaining the official linking QR code for the phone number you wish to link. You must approve and complete the linking process through WhatsApp Business on your device.
- </p>
+<p data-en="The $200 USD service fee is displayed for your review. Any payment must be made through a clearly identified, verified payment provider. Payment does not automatically link a WhatsApp account. Linking must be authorised through the official WhatsApp Business app."
+data-es="La tarifa de servicio de 200 USD se muestra para su revisión. Cualquier pago debe realizarse mediante un proveedor de pagos identificado y verificado. El pago no vincula automáticamente una cuenta de WhatsApp. La vinculación debe autorizarse mediante la aplicación oficial WhatsApp Business.">
+The $200 USD service fee is displayed for your review. Any payment must be made through a clearly identified, verified payment provider. Payment does not automatically link a WhatsApp account. Linking must be authorised through the official WhatsApp Business app.
+</p>
 </div>
 
 <form id="requestForm">
@@ -141,7 +73,7 @@ Complete the form to request WhatsApp Business linking assistance.
 <label data-en="Email Address" data-es="Correo electrónico">Email Address</label>
 <input type="email" name="email" required>
 
-<label data-en="Phone Number to Link" data-es="Número de teléfono que desea vincular">Phone Number to Link</label>
+<label data-en="Phone Number" data-es="Número de teléfono">Phone Number</label>
 <input type="tel" name="phone" required>
 
 <label data-en="Country" data-es="País">Country</label>
@@ -150,63 +82,65 @@ Complete the form to request WhatsApp Business linking assistance.
 <label data-en="Additional Information" data-es="Información adicional">Additional Information</label>
 <textarea name="details" rows="3"></textarea>
 
-<p class="small"
-data-en="Never share your WhatsApp password, SMS verification code or linking code with anyone."
-data-es="Nunca comparta su contraseña de WhatsApp, código SMS de verificación ni código de vinculación.">
-Never share your WhatsApp password, SMS verification code or linking code with anyone.
+<p class="small">
+Never share WhatsApp passwords, SMS verification codes or linking codes.
 </p>
 
 <button type="submit"
 data-en="Submit Request"
-data-es="Enviar solicitud">Submit Request</button>
+data-es="Enviar solicitud">
+Submit Request
+</button>
 
 </form>
 </section>
 
 <section id="success">
-<h2 data-en="Request Received!"
-data-es="¡Solicitud recibida!">Request Received!</h2>
+<div class="success-icon">✓</div>
 
-<p data-en="Thank you for contacting WLA. Your request has been prepared. Our team will contact you by email."
-data-es="Gracias por contactar con WLA. Hemos recibido su solicitud. Nuestro equipo se comunicará con usted por correo electrónico.">
-Thank you for contacting WLA. Your request has been prepared. Our team will contact you by email.
+<h2 data-en="Registration Completed!"
+data-es="¡Registro completado!">
+Registration Completed!
+</h2>
+
+<p data-en="Thank you for choosing WLA. Your request has been prepared. Our team will contact you through your registered email address."
+data-es="Gracias por elegir WLA. Su solicitud ha sido preparada. Nuestro equipo se pondrá en contacto con usted a través de su correo electrónico registrado.">
+Thank you for choosing WLA. Your request has been prepared. Our team will contact you through your registered email address.
 </p>
 </section>
-
-<p class="small">
-WLA is an independent assistance service and is not affiliated with WhatsApp or Meta. Payments do not guarantee successful linking.
-</p>
 
 </main>
 
 <script>
-function setLanguage(lang){
- document.documentElement.lang=lang;
- document.querySelectorAll('[data-en]').forEach(el=>{
-  el.textContent=el.dataset[lang];
- });
+function setLanguage(lang) {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-en]').forEach(el => {
+    el.textContent = el.dataset[lang];
+  });
 }
 
 document.getElementById('requestForm')
-.addEventListener('submit',function(e){
- e.preventDefault();
+.addEventListener('submit', function(e) {
+  e.preventDefault();
 
- const data=new FormData(this);
- const subject=encodeURIComponent('New WLA Customer Request');
+  const data = new FormData(this);
 
- const body=encodeURIComponent(
-  'Name: '+data.get('name')+'\n'+
-  'Email: '+data.get('email')+'\n'+
-  'Phone: '+data.get('phone')+'\n'+
-  'Country: '+data.get('country')+'\n'+
-  'Details: '+data.get('details')
- );
+  const subject = encodeURIComponent("WLA Customer Request");
 
- document.getElementById('registration').style.display='none';
- document.getElementById('success').style.display='block';
+  const body = encodeURIComponent(
+    "Name: " + data.get("name") + "\n" +
+    "Email: " + data.get("email") + "\n" +
+    "Phone: " + data.get("phone") + "\n" +
+    "Country: " + data.get("country") + "\n" +
+    "Details: " + data.get("details")
+  );
 
- window.location.href=
- 'mailto:Anigbohemmanuel@gmail.com?subject='+subject+'&body='+body;
+  window.location.href =
+    "mailto:Anigbohemmanuel@gmail.com?subject=" +
+    subject + "&body=" + body;
+
+  document.getElementById("registration").style.display = "none";
+  document.getElementById("success").style.display = "block";
 });
 </script>
 
