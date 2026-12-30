@@ -146,3 +146,11 @@ form button {
         font-size: 19px;
     }
 }
+.banner {
+  display: block;
+  width: 180px;
+  max-width: 70%;
+  height: auto;
+  margin: 12px auto;
+  border-radius: 10px;
+}
